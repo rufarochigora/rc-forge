@@ -4,7 +4,7 @@
 // To use a new icon in the sidebar, add it to navIcons.jsx and list it here.
 
 import { HomeIcon, PackageIcon } from '../icons';
-import { ChipIcon, BoltIcon, PhoneIcon, ConduitIcon } from './navIcons';
+import { ChipIcon, BoltIcon, PhoneIcon, ConduitIcon, GearIcon, PrototypeIcon, CubeIcon } from './navIcons';
 
 export const NAV_ICONS = {
   home: HomeIcon,
@@ -13,4 +13,7 @@ export const NAV_ICONS = {
   package: PackageIcon,
   phone: PhoneIcon,
   conduit: ConduitIcon,
+  gear: GearIcon,
+  prototype: PrototypeIcon,
+  cube: CubeIcon,
 };

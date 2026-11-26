@@ -24,3 +24,14 @@ dist-ssr
 *.sw?
 
 .vercel
+
+# Environment files (VITE_ORDER_TOKEN lives here)
+.env
+.env.*
+!.env.example
+
+# Apps Script backend: contains the order token, spreadsheet ID and recipient emails
+apps-script/
+
+# Customer uploads must never reach GitHub
+uploads/

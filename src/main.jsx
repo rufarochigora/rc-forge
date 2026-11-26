@@ -11,6 +11,11 @@ import SiteLayout from './components/nav/SiteLayout.jsx'
 import SolarElectricalTubing from './SolarElectricalTubing.jsx'
 import PowerInfrastructure from './PowerInfrastructure.jsx'
 import PowerCategoryPage from './PowerCategoryPage.jsx'
+import EngineeringProjects from './EngineeringProjects.jsx'
+import ProjectDetail from './ProjectDetail.jsx'
+import PrototypeServices from './PrototypeServices.jsx'
+import ServiceRequestPage from './ServiceRequestPage.jsx'
+import { SERVICES } from './config/engineering.js'
 import NotFound from './NotFound.jsx'
 
 createRoot(document.getElementById('root')).render(
@@ -28,6 +33,13 @@ createRoot(document.getElementById('root')).render(
           <Route path="/solar-electrical-tubing" element={<Navigate to="/solar-elecrical-tubing" replace />} />
           <Route path="/power-infrastructure" element={<PowerInfrastructure />} />
           <Route path="/power-infrastructure/:slug" element={<PowerCategoryPage />} />
+          {/* Engineering portfolio and service requests */}
+          <Route path="/projects" element={<EngineeringProjects />} />
+          <Route path="/projects/:slug" element={<ProjectDetail />} />
+          <Route path="/prototype-services" element={<PrototypeServices />} />
+          <Route path={SERVICES.standard.path} element={<ServiceRequestPage service={SERVICES.standard} />} />
+          <Route path={SERVICES.premium.path} element={<ServiceRequestPage service={SERVICES.premium} />} />
+          <Route path={SERVICES.printing.path} element={<ServiceRequestPage service={SERVICES.printing} />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </SiteLayout>

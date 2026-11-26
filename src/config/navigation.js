@@ -13,6 +13,7 @@
 // `neverActive` is for shortcut links (hash/category links) that should not
 // look "current".
 
+import { PROJECTS_PATH, SERVICES, SERVICES_HUB_PATH } from './engineering';
 import {
   POWER_CATEGORIES,
   POWER_HUB_PATH,
@@ -68,6 +69,22 @@ export const NAVIGATION = [
         matchPrefixes: [POWER_HUB_PATH, TUBING_PATH],
         children: powerChildren,
       },
+    ],
+  },
+  {
+    id: 'engineering',
+    title: 'Engineering',
+    items: [
+      { id: 'eng-projects', label: 'Engineering Projects', href: PROJECTS_PATH, icon: 'gear', matchPrefixes: [PROJECTS_PATH] },
+      {
+        id: 'eng-services',
+        label: 'Prototype Services',
+        href: SERVICES_HUB_PATH,
+        icon: 'prototype',
+        // Highlights on the hub and on the standard / premium request pages.
+        matchPrefixes: [SERVICES_HUB_PATH],
+      },
+      { id: 'eng-printing', label: '3D Printing', href: SERVICES.printing.path, icon: 'cube' },
     ],
   },
   {

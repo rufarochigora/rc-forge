@@ -94,3 +94,30 @@ export function ExpandIcon(props) {
     </svg>
   );
 }
+
+export function GearIcon(props) {
+  return (
+    <svg {...base} {...props}>
+      <circle cx="12" cy="12" r="3.2" />
+      <path d="M12 3.5v2.6M12 17.9v2.6M3.5 12h2.6M17.9 12h2.6M6 6l1.9 1.9M16.1 16.1 18 18M18 6l-1.9 1.9M7.9 16.1 6 18" />
+    </svg>
+  );
+}
+
+export function PrototypeIcon(props) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M9 3.5h6M10 3.5v5.2L5.2 17a2.2 2.2 0 0 0 1.9 3.3h9.8a2.2 2.2 0 0 0 1.9-3.3L14 8.7V3.5" />
+      <path d="M8 14.5h8" />
+    </svg>
+  );
+}
+
+export function CubeIcon(props) {
+  return (
+    <svg {...base} {...props}>
+      <path d="m12 3 8 4.2v9.6L12 21l-8-4.2V7.2z" />
+      <path d="m4 7.2 8 4.3 8-4.3M12 11.5V21" />
+    </svg>
+  );
+}
